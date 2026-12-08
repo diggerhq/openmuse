@@ -76,7 +76,8 @@ coordinator from the owner menu so its callback uses the new origin.
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/diggerhq/openmuse)
 
 Follow the host guide for secrets and agent setup:
-[Cloudflare Workers](docs/deploy/cloudflare.md) ·
+[Cloudflare Workers](docs/deploy/cloudflare.md) (the $0 path; what is
+verified and what still needs accounts: [$0 deployment](docs/deploy/zero-cost.md)) ·
 [Render](docs/deploy/render.md) ·
 [Docker](docs/deploy/docker.md) ·
 [Fly.io](docs/deploy/fly.md).
